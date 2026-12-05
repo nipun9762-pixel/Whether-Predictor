@@ -1,0 +1,16 @@
+{
+    "Model": "Logistic Regression",
+    "Member_IT": "IT24100242",
+    "Member_Name": "Himanshu S.D.V.M.",
+    "Accuracy": 0.7643,
+    "Precision": 0.373,
+    "Recall": 0.7444,
+    "F1_Score": 0.497,
+    "ROC_AUC": 0.8367,
+    "Best_Params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "penalty": "l2",
+        "solver": "lbfgs"
+    }
+}

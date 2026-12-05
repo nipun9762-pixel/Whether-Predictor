@@ -1,0 +1,16 @@
+{
+    "Model": "Decision Tree Classifier",
+    "Member_IT": "IT25100239",
+    "Member_Name": "Pelithanthri J.S.",
+    "Accuracy": 0.7643,
+    "Precision": 0.3696,
+    "Recall": 0.718,
+    "F1_Score": 0.488,
+    "ROC_AUC": 0.8172,
+    "Best_Params": {
+        "class_weight": "balanced",
+        "criterion": "entropy",
+        "max_depth": 10,
+        "min_samples_split": 20
+    }
+}

@@ -1,0 +1,17 @@
+# Avoid sending university data, notebooks, local environments, and caches to Docker.
+**/.env
+**/.env.*
+**
+!app/
+!app/**
+!dashboard/
+!dashboard/**
+!scripts/
+!scripts/**
+!monitoring/
+!monitoring/**
+!artifacts/
+!artifacts/*.joblib
+!artifacts/*.json
+!requirements.txt
+!Dockerfile

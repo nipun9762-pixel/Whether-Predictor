@@ -1,0 +1,283 @@
+{
+    "model_name": "Multi-Layer Perceptron (MLP / Neural Network)",
+    "it_number": "IT25103067",
+    "member_name": "Perera A.M.M.",
+    "best_params": {
+        "alpha": 0.01,
+        "hidden_layer_sizes": [
+            128,
+            64
+        ],
+        "learning_rate_init": 0.001
+    },
+    "best_cv_f1_score": 0.43785980759468773,
+    "metrics_test": {
+        "Model": "Multi-Layer Perceptron (MLP / Neural Network)",
+        "Member_IT": "IT25103067",
+        "Member_Name": "Perera A.M.M.",
+        "Accuracy": 0.8731,
+        "Precision": 0.7125,
+        "Recall": 0.3168,
+        "F1_Score": 0.4386,
+        "ROC_AUC": 0.8451,
+        "Best_Params": {
+            "alpha": 0.01,
+            "hidden_layer_sizes": "(128, 64)",
+            "learning_rate_init": 0.001
+        }
+    },
+    "all_cv_results": [
+        {
+            "rank": 17,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.4155101580569152,
+            "std_cv_f1": 0.011856281572959737,
+            "mean_train_f1": 0.41723515482165896
+        },
+        {
+            "rank": 11,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.4238155810953398,
+            "std_cv_f1": 0.011796854939972751,
+            "mean_train_f1": 0.4241426139955203
+        },
+        {
+            "rank": 14,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.41960943827113456,
+            "std_cv_f1": 0.017315139161852438,
+            "mean_train_f1": 0.423864749610236
+        },
+        {
+            "rank": 15,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.41721072512515595,
+            "std_cv_f1": 0.013009369077069845,
+            "mean_train_f1": 0.4199829685069349
+        },
+        {
+            "rank": 2,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.4341151551080024,
+            "std_cv_f1": 0.012811267028542217,
+            "mean_train_f1": 0.4396964484797382
+        },
+        {
+            "rank": 7,
+            "params": {
+                "alpha": 0.0001,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.4260137024916502,
+            "std_cv_f1": 0.020486187252044295,
+            "mean_train_f1": 0.4277323624561862
+        },
+        {
+            "rank": 5,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.4292764169063955,
+            "std_cv_f1": 0.011943563390123582,
+            "mean_train_f1": 0.4308375414958654
+        },
+        {
+            "rank": 18,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.4114859644851882,
+            "std_cv_f1": 0.024032064335094642,
+            "mean_train_f1": 0.41466417980909753
+        },
+        {
+            "rank": 9,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.42463172118112985,
+            "std_cv_f1": 0.0277426877597723,
+            "mean_train_f1": 0.4284482310570918
+        },
+        {
+            "rank": 3,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.4333041416650401,
+            "std_cv_f1": 0.017348313721153717,
+            "mean_train_f1": 0.43576919210268067
+        },
+        {
+            "rank": 8,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.42565825932905144,
+            "std_cv_f1": 0.0037245561423978005,
+            "mean_train_f1": 0.4312493750684875
+        },
+        {
+            "rank": 6,
+            "params": {
+                "alpha": 0.001,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.42639251057058913,
+            "std_cv_f1": 0.027609462770220004,
+            "mean_train_f1": 0.4313070797214646
+        },
+        {
+            "rank": 13,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.4206347343148898,
+            "std_cv_f1": 0.014659558742770569,
+            "mean_train_f1": 0.42049232194350905
+        },
+        {
+            "rank": 4,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    32,
+                    16
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.43324170057404493,
+            "std_cv_f1": 0.01300259551578868,
+            "mean_train_f1": 0.4374930873993808
+        },
+        {
+            "rank": 12,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.42089012326212705,
+            "std_cv_f1": 0.013999144433473033,
+            "mean_train_f1": 0.42304168485480387
+        },
+        {
+            "rank": 10,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    64,
+                    32
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.42403833810858493,
+            "std_cv_f1": 0.015313729716481463,
+            "mean_train_f1": 0.4253226230443216
+        },
+        {
+            "rank": 1,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.001
+            },
+            "mean_cv_f1": 0.43785980759468773,
+            "std_cv_f1": 0.0250021465224396,
+            "mean_train_f1": 0.4446619159800097
+        },
+        {
+            "rank": 16,
+            "params": {
+                "alpha": 0.01,
+                "hidden_layer_sizes": [
+                    128,
+                    64
+                ],
+                "learning_rate_init": 0.01
+            },
+            "mean_cv_f1": 0.41557584857927543,
+            "std_cv_f1": 0.02439348218081488,
+            "mean_train_f1": 0.4199483803134304
+        }
+    ]
+}

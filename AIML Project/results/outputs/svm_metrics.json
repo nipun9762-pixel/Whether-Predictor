@@ -1,0 +1,15 @@
+{
+    "Model": "Support Vector Machine (SVM)",
+    "Member_IT": "IT25102421",
+    "Member_Name": "Weerasinghe K.K.N.T.",
+    "Accuracy": 0.8704,
+    "Precision": 0.685,
+    "Recall": 0.3173,
+    "F1_Score": 0.4337,
+    "ROC_AUC": 0.8364,
+    "Best_Params": {
+        "estimator__C": 10.0,
+        "estimator__class_weight": null,
+        "estimator__loss": "squared_hinge"
+    }
+}

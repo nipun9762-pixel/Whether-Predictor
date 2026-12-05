@@ -1,0 +1,7 @@
+Model,Member_IT,Member_Name,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Best_Params
+Decision Tree Classifier,IT25100239,Pelithanthri J.S.,0.7643,0.3696,0.718,0.488,0.8172,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 20}"
+Logistic Regression,IT24100242,Himanshu S.D.V.M.,0.7643,0.373,0.7444,0.497,0.8367,"{'C': 1.0, 'class_weight': 'balanced', 'penalty': 'l2', 'solver': 'lbfgs'}"
+Multi-Layer Perceptron (MLP / Neural Network),IT25103067,Perera A.M.M.,0.8731,0.7125,0.3168,0.4386,0.8451,"{'alpha': 0.01, 'hidden_layer_sizes': '(128, 64)', 'learning_rate_init': 0.001}"
+Random Forest Classifier,IT25101305,Dhananjaya E.A.N.,0.8432,0.4991,0.6119,0.5498,0.8546,"{'class_weight': 'balanced', 'max_depth': 20, 'min_samples_split': 5, 'n_estimators': 150}"
+Support Vector Machine (SVM),IT25102421,Weerasinghe K.K.N.T.,0.8704,0.685,0.3173,0.4337,0.8364,"{'estimator__C': 10.0, 'estimator__class_weight': None, 'estimator__loss': 'squared_hinge'}"
+Gradient Boosting / XGBoost,IT25102143,De Silva W.M.D.,0.8742,0.694,0.3502,0.4655,0.8556,"{'learning_rate': 0.1, 'max_depth': 7, 'n_estimators': 150, 'subsample': 0.8}"

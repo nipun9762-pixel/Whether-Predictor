@@ -1,0 +1,16 @@
+{
+    "Model": "Random Forest Classifier",
+    "Member_IT": "IT25101305",
+    "Member_Name": "Dhananjaya E.A.N.",
+    "Accuracy": 0.8432,
+    "Precision": 0.4991,
+    "Recall": 0.6119,
+    "F1_Score": 0.5498,
+    "ROC_AUC": 0.8546,
+    "Best_Params": {
+        "class_weight": "balanced",
+        "max_depth": 20,
+        "min_samples_split": 5,
+        "n_estimators": 150
+    }
+}

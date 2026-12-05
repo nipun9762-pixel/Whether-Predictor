@@ -1,0 +1,72 @@
+{
+  "model_name": "Random Forest Classifier",
+  "target": "RainTomorrow",
+  "feature_names": [
+    "MinTemp",
+    "MaxTemp",
+    "Rainfall",
+    "Sunshine",
+    "WindGustSpeed",
+    "Humidity9am",
+    "Humidity3pm",
+    "Pressure3pm",
+    "Cloud9am",
+    "Cloud3pm"
+  ],
+  "feature_order": [
+    "MinTemp",
+    "MaxTemp",
+    "Rainfall",
+    "Sunshine",
+    "WindGustSpeed",
+    "Humidity9am",
+    "Humidity3pm",
+    "Pressure3pm",
+    "Cloud9am",
+    "Cloud3pm"
+  ],
+  "model_artifact": "random_forest_model.joblib",
+  "model_sha256": "ab54fbc0261e44a8d236855eea83c03d058b56dfd5fd0b7266dfa33e4ea13c00",
+  "scaler_artifact": "minmax_scaler.joblib",
+  "scaler_sha256": "c75eefd0d08c854904b22ab9392bc28902086393e68f879ea45ccf93b5aaf125",
+  "scaler_type": "sklearn.preprocessing.MinMaxScaler",
+  "scikit_learn_version": "1.9.1",
+  "python_version": "3.14.3",
+  "runtime_dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "joblib": "1.6.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "scaler_training_rows": 116522,
+  "training_metrics": {
+    "Model": "Random Forest Classifier",
+    "Member_IT": "IT25101305",
+    "Member_Name": "Dhananjaya E.A.N.",
+    "Accuracy": 0.8432,
+    "Precision": 0.4991,
+    "Recall": 0.6119,
+    "F1_Score": 0.5498,
+    "ROC_AUC": 0.8546,
+    "Best_Params": {
+      "class_weight": "balanced",
+      "max_depth": 20,
+      "min_samples_split": 5,
+      "n_estimators": 150
+    }
+  },
+  "preprocessing": {
+    "numeric_missing_values": "median, fitted on the full raw dataset",
+    "categorical_missing_values": "mode, fitted on the full raw dataset",
+    "date_features": [
+      "Year",
+      "Month",
+      "Day"
+    ],
+    "categorical_encoding": "pandas.get_dummies(drop_first=True)",
+    "outlier_filter": "Rainfall IQR rule from original group pipeline",
+    "scaling": "MinMaxScaler fitted on selected numeric features"
+  },
+  "data_leakage_note": "The original project fits its scaler before the train-test split. This lets held-out feature distributions influence scaling and can cause data leakage. This reconstruction preserves that behavior for compatibility with the already-trained model; it does not retrain it."
+}

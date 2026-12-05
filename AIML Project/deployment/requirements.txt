@@ -1,0 +1,14 @@
+# Core inference versions verified by loading the saved model and scaler.
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+streamlit==1.68.0
+prometheus-client==0.26.0
+psutil==7.2.2
+pydantic==2.14.4
+numpy==2.5.5
+pandas==3.1.2
+joblib==1.6.0
+scipy==1.18.1
+scikit-learn==1.9.1
+pytest
+httpx==0.29.0

@@ -1,0 +1,116 @@
+{
+    "model_name": "Support Vector Machine (SVM)",
+    "it_number": "IT25102421",
+    "member_name": "Weerasinghe K.K.N.T.",
+    "best_params": {
+        "estimator__C": 10.0,
+        "estimator__class_weight": null,
+        "estimator__loss": "squared_hinge"
+    },
+    "best_cv_f1_score": 0.4119608866430212,
+    "metrics_test": {
+        "Model": "Support Vector Machine (SVM)",
+        "Member_IT": "IT25102421",
+        "Member_Name": "Weerasinghe K.K.N.T.",
+        "Accuracy": 0.8704,
+        "Precision": 0.685,
+        "Recall": 0.3173,
+        "F1_Score": 0.4337,
+        "ROC_AUC": 0.8364,
+        "Best_Params": {
+            "estimator__C": 10.0,
+            "estimator__class_weight": null,
+            "estimator__loss": "squared_hinge"
+        }
+    },
+    "all_cv_results": [
+        {
+            "rank": 4,
+            "params": {
+                "estimator__C": 0.01,
+                "estimator__class_weight": null,
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4110008852698076,
+            "std_cv_f1": 0.007069656534842051,
+            "mean_train_f1": 0.41086597240851397
+        },
+        {
+            "rank": 8,
+            "params": {
+                "estimator__C": 0.01,
+                "estimator__class_weight": "balanced",
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4090449498470094,
+            "std_cv_f1": 0.00607931720599947,
+            "mean_train_f1": 0.40904451354846294
+        },
+        {
+            "rank": 3,
+            "params": {
+                "estimator__C": 0.1,
+                "estimator__class_weight": null,
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4114748542580486,
+            "std_cv_f1": 0.007480540552825414,
+            "mean_train_f1": 0.4123935562676265
+        },
+        {
+            "rank": 5,
+            "params": {
+                "estimator__C": 0.1,
+                "estimator__class_weight": "balanced",
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.41087392850612536,
+            "std_cv_f1": 0.008465994333152923,
+            "mean_train_f1": 0.4102425790667579
+        },
+        {
+            "rank": 2,
+            "params": {
+                "estimator__C": 1.0,
+                "estimator__class_weight": null,
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4119043600878479,
+            "std_cv_f1": 0.00801879593761731,
+            "mean_train_f1": 0.412776375002389
+        },
+        {
+            "rank": 6,
+            "params": {
+                "estimator__C": 1.0,
+                "estimator__class_weight": "balanced",
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4107917308517134,
+            "std_cv_f1": 0.008453140579838292,
+            "mean_train_f1": 0.4105893399726942
+        },
+        {
+            "rank": 1,
+            "params": {
+                "estimator__C": 10.0,
+                "estimator__class_weight": null,
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4119608866430212,
+            "std_cv_f1": 0.008223035141312606,
+            "mean_train_f1": 0.4128471649146065
+        },
+        {
+            "rank": 7,
+            "params": {
+                "estimator__C": 10.0,
+                "estimator__class_weight": "balanced",
+                "estimator__loss": "squared_hinge"
+            },
+            "mean_cv_f1": 0.4106775984837981,
+            "std_cv_f1": 0.008412870435797736,
+            "mean_train_f1": 0.4106790400020898
+        }
+    ]
+}

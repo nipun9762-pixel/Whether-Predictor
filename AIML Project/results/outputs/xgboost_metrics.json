@@ -1,0 +1,16 @@
+{
+    "Model": "Gradient Boosting / XGBoost",
+    "Member_IT": "IT25102143",
+    "Member_Name": "De Silva W.M.D.",
+    "Accuracy": 0.8747,
+    "Precision": 0.6963,
+    "Recall": 0.3527,
+    "F1_Score": 0.4682,
+    "ROC_AUC": 0.8554,
+    "Best_Params": {
+        "learning_rate": 0.1,
+        "max_depth": 7,
+        "n_estimators": 150,
+        "subsample": 0.8
+    }
+}

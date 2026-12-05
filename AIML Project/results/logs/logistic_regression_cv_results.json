@@ -1,0 +1,126 @@
+{
+    "model_name": "Logistic Regression",
+    "it_number": "IT24100242",
+    "member_name": "Himanshu S.D.V.M.",
+    "best_params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "penalty": "l2",
+        "solver": "lbfgs"
+    },
+    "best_cv_f1_score": 0.49050087941488413,
+    "metrics_test": {
+        "Model": "Logistic Regression",
+        "Member_IT": "IT24100242",
+        "Member_Name": "Himanshu S.D.V.M.",
+        "Accuracy": 0.7643,
+        "Precision": 0.373,
+        "Recall": 0.7444,
+        "F1_Score": 0.497,
+        "ROC_AUC": 0.8367,
+        "Best_Params": {
+            "C": 1.0,
+            "class_weight": "balanced",
+            "penalty": "l2",
+            "solver": "lbfgs"
+        }
+    },
+    "all_cv_results": [
+        {
+            "rank": 8,
+            "params": {
+                "C": 0.01,
+                "class_weight": null,
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.29008116023739217,
+            "std_cv_f1": 0.004141758582564099,
+            "mean_train_f1": 0.2904378535325899
+        },
+        {
+            "rank": 4,
+            "params": {
+                "C": 0.01,
+                "class_weight": "balanced",
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.4851637156240895,
+            "std_cv_f1": 0.0009524382824143441,
+            "mean_train_f1": 0.48511801059547943
+        },
+        {
+            "rank": 7,
+            "params": {
+                "C": 0.1,
+                "class_weight": null,
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.39736619198881146,
+            "std_cv_f1": 0.006216247341898188,
+            "mean_train_f1": 0.39753049582637506
+        },
+        {
+            "rank": 3,
+            "params": {
+                "C": 0.1,
+                "class_weight": "balanced",
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.4901118409612651,
+            "std_cv_f1": 0.001483122015038479,
+            "mean_train_f1": 0.49045498455683934
+        },
+        {
+            "rank": 6,
+            "params": {
+                "C": 1.0,
+                "class_weight": null,
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.4126998641017189,
+            "std_cv_f1": 0.007396887571417973,
+            "mean_train_f1": 0.4121619477368429
+        },
+        {
+            "rank": 1,
+            "params": {
+                "C": 1.0,
+                "class_weight": "balanced",
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.49050087941488413,
+            "std_cv_f1": 0.0011004528555346056,
+            "mean_train_f1": 0.49067225494422273
+        },
+        {
+            "rank": 5,
+            "params": {
+                "C": 10.0,
+                "class_weight": null,
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.41469777002367075,
+            "std_cv_f1": 0.007397172700909472,
+            "mean_train_f1": 0.4135941279700586
+        },
+        {
+            "rank": 2,
+            "params": {
+                "C": 10.0,
+                "class_weight": "balanced",
+                "penalty": "l2",
+                "solver": "lbfgs"
+            },
+            "mean_cv_f1": 0.4903734403115771,
+            "std_cv_f1": 0.0009688873968597014,
+            "mean_train_f1": 0.490449632694523
+        }
+    ]
+}
